@@ -39,3 +39,4 @@ cd programs && bash run_all.sh && cd ..
 `init → add → commit → log`, edit + `git diff`, branch + merge,
 create and resolve a merge conflict, push/pull/clone over SSH.
 Added line for diff demo.
+Branch demo line.
