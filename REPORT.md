@@ -6,7 +6,7 @@
 | Team members | Ahmed Ehab — 224101673 <br> Mario Moheb Jaqub — 224101675 |
 | Submission date | 18 December 2026 |
 | Environment | Ubuntu 26.04.1 LTS in VirtualBox (`lsb_release -a`) |
-| GitHub repository | [LINK_INSERTED_ON_PUSH] |
+| GitHub repository | https://github.com/blahblahbb602-prog/OS_X |
 
 ## 1. Overview
 
