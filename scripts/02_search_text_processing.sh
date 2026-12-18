@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # 4.2 find/grep/head/tail/sort/uniq/wc, count matches, save report.
-DIR="${1:-$HOME/OS_Project_Simple}"
+DIR="${1:-$HOME/OS_X}"
 WORD="${2:-Linux}"
 [ -d "$DIR" ] || { echo "ERROR: $DIR not found - run script 01 first" >&2; exit 1; }
 {

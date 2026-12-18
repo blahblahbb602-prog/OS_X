@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # 4.1 Main dir + 3 subdirs, sample files, copy/move, tree, delete one test file.
-DIR="${1:-$HOME/OS_Project_Simple}"        # $1 or default absolute path
+DIR="${1:-$HOME/OS_X}"        # $1 or default absolute path
 mkdir -p "$DIR/documents" "$DIR/data" "$DIR/backup"   # -p: ok if already exists
 echo "Linux is an operating system" > "$DIR/documents/notes.txt"
 printf '10\nLinux\n20\nLinux\n30\nUbuntu\n' > "$DIR/data/numbers.txt"

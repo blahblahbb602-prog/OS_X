@@ -18,7 +18,7 @@ for version control. Each script is intentionally short.
 
 | Script | What it does | Key commands |
 |---|---|---|
-| `01_directory_file_management.sh` | Main dir + 3 subdirs, sample files, copy, rename, show structure, delete one test file. `mkdir -p` = ok if exists; default absolute path `$HOME/OS_Project_Simple`, relative demo in a subshell, functions not needed. | `mkdir -p`, `cp`, `mv`, `rm -f`, `ls -R` |
+| `01_directory_file_management.sh` | Main dir + 3 subdirs, sample files, copy, rename, show structure, delete one test file. `mkdir -p` = ok if exists; default absolute path `$HOME/OS_X`, relative demo in a subshell, functions not needed. | `mkdir -p`, `cp`, `mv`, `rm -f`, `ls -R` |
 | `02_search_text_processing.sh` | Finds `.txt` files, greps a word, counts matches, shows head/tail, word-count pipeline, saves `search_report.txt` | `find`, `grep -rn -i`, `head`, `tail`, `wc -l`, `sort`, `uniq -c`, `tee` |
 | `03_permissions_user_group.sh` | Creates test files, changes permissions, shows `ls -l`, prints user/group info. Admin commands are printed, not run without root permission. | `chmod 644/755/750`, `whoami`, `id`, `groups`, `who` |
 | `04_system_info_report.sh` | System report saved to `system_report.txt` | `date`, `whoami`, `hostname`, `pwd`, `df -h`, `free -h`, `ps aux` |
