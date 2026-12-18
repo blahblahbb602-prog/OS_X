@@ -1,0 +1,11 @@
+search_report.txt
+system_report.txt
+backups/
+restore_test_*/
+data_to_backup/
+test_permissions/
+demo_data/
+programs/c_program
+programs/cpp_program
+programs/*.class
+__pycache__/
